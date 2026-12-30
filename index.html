@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#241a16">
+  <meta name="description" content="Discover carefully crafted coffee, warm hospitality, and a quiet corner to call your own at Brew Haven.">
+  <title>BREW HAVEN — Coffee, made a little more beautiful</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <nav class="navigation page-width" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Brew Haven home">
+        <span class="brand-mark" aria-hidden="true">B<span>·</span>H</span>
+        <span class="brand-name">BREW HAVEN<small>COFFEE & COMPANY</small></span>
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+      <label class="menu-button" for="nav-toggle" aria-hidden="true"><span></span><span></span></label>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">Our story</a>
+        <a href="#menu">The menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a class="button button-small" href="#contact">Order a coffee <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- A welcoming first impression, with the coffee image kept behind the text. -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-shade"></div>
+      <div class="hero-content page-width">
+        <p class="eyebrow eyebrow-light"><span></span> SLOW MORNINGS START HERE</p>
+        <h1 id="hero-title">A perfect cup<br>of coffee, <em>every time.</em></h1>
+        <p class="hero-copy">Good coffee, kind company, and a little room to breathe. Find your moment at Brew Haven.</p>
+        <div class="hero-actions">
+          <a class="button" href="#menu">Explore the menu <span aria-hidden="true">↗</span></a>
+          <a class="text-link light-link" href="#about">Get to know us <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span>Thoughtfully sourced. Lovingly poured.</span></div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to our story"><span></span> SCROLL TO DISCOVER</a>
+    </section>
+
+    <!-- Short introduction to the shop and its approach to coffee. -->
+    <section class="about section-pad page-width" id="about">
+      <div class="about-image-wrap">
+        <img class="about-image" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Barista preparing coffee in the warm light of a café">
+        <div class="image-caption"><span class="caption-icon">✳</span><span>MADE WITH CARE<small>From bean to your hands</small></span></div>
+        <div class="image-outline" aria-hidden="true"></div>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow"><span></span> A LITTLE ABOUT US</p>
+        <h2>More than coffee.<br><em>A place to belong.</em></h2>
+        <p class="body-copy">We believe the best things happen when you slow down. So we built a neighbourhood haven around beautifully sourced beans, skilled hands, and the kind of welcome that makes you stay a little longer.</p>
+        <p class="body-copy">Every cup has a story, from the farmers who grow our coffee to the barista who remembers your name. We’re glad you’re here for it.</p>
+        <a class="text-link" href="#contact">Come say hello <span aria-hidden="true">→</span></a>
+        <div class="about-stats">
+          <div><strong>12<span>+</span></strong><small>YEARS BREWING</small></div>
+          <div><strong>100<span>%</span></strong><small>GOOD COMPANY</small></div>
+          <div><strong>4.9<span>★</span></strong><small>LOCAL LOVE</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu cards share one structure for a consistent, easy-to-scan menu. -->
+    <section class="menu-section section-pad" id="menu">
+      <div class="page-width">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span> THE GOOD STUFF</p>
+            <h2>Made for your <em>kind of day.</em></h2>
+          </div>
+          <p class="heading-aside">A few house favourites, made fresh<br>and always worth the little pause.</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&amp;fit=crop&amp;w=760&amp;q=85" alt="Creamy cappuccino with delicate latte art"><span class="menu-number">01</span></div>
+            <div class="menu-card-info"><div><h3>Cappuccino</h3><p>Velvety foam, a little cocoa, a lot of comfort.</p></div><span class="price">$4.50</span></div>
+            <a class="card-order" href="#contact" aria-label="Order a Cappuccino">Order this <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="menu-card">
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&amp;fit=crop&amp;w=760&amp;q=85" alt="A freshly pulled espresso in a small ceramic cup"><span class="menu-number">02</span></div>
+            <div class="menu-card-info"><div><h3>Espresso</h3><p>Deep, balanced, and gone far too soon.</p></div><span class="price">$3.25</span></div>
+            <a class="card-order" href="#contact" aria-label="Order an Espresso">Order this <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="menu-card">
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&amp;fit=crop&amp;w=760&amp;q=85" alt="Chilled iced coffee served over ice"><span class="menu-number">03</span></div>
+            <div class="menu-card-info"><div><h3>Cold Coffee</h3><p>Slow-steeped overnight. Bright mornings optional.</p></div><span class="price">$5.00</span></div>
+            <a class="card-order" href="#contact" aria-label="Order a Cold Coffee">Order this <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="menu-card">
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&amp;fit=crop&amp;w=760&amp;q=85" alt="Latte with a heart-shaped latte art design"><span class="menu-number">04</span></div>
+            <div class="menu-card-info"><div><h3>Latte</h3><p>Silky steamed milk meets our house espresso.</p></div><span class="price">$4.75</span></div>
+            <a class="card-order" href="#contact" aria-label="Order a Latte">Order this <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="menu-card">
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&amp;fit=crop&amp;w=760&amp;q=85" alt="Rich mocha coffee with a dusting of chocolate"><span class="menu-number">05</span></div>
+            <div class="menu-card-info"><div><h3>Mocha</h3><p>Real chocolate, rich espresso, no regrets.</p></div><span class="price">$5.25</span></div>
+            <a class="card-order" href="#contact" aria-label="Order a Mocha">Order this <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="menu-card">
+            <div class="menu-photo"><img src="https://images.unsplash.com/photo-1497515114629-f71d768fd07c?auto=format&amp;fit=crop&amp;w=760&amp;q=85" alt="A warm cup of black Americano coffee"><span class="menu-number">06</span></div>
+            <div class="menu-card-info"><div><h3>Americano</h3><p>Espresso opened up, with room for a long sip.</p></div><span class="price">$3.75</span></div>
+            <a class="card-order" href="#contact" aria-label="Order an Americano">Order this <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+        <p class="menu-footnote">All our coffees are available with oat, almond, or soy milk. Just ask us.</p>
+      </div>
+    </section>
+
+    <section class="features section-pad" aria-labelledby="features-title">
+      <div class="page-width">
+        <div class="features-intro">
+          <p class="eyebrow eyebrow-light"><span></span> THE BREW HAVEN DIFFERENCE</p>
+          <h2 id="features-title">A few reasons to<br><em>make yourself at home.</em></h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature"><span class="feature-icon" aria-hidden="true">✳</span><span class="feature-index">01 / SOURCED WELL</span><h3>Fresh, honest beans</h3><p>Traceable, thoughtfully sourced coffee roasted for a cup that feels good in every way.</p></article>
+          <article class="feature"><span class="feature-icon" aria-hidden="true">◈</span><span class="feature-index">02 / MADE WITH CARE</span><h3>Quality in every cup</h3><p>We sweat the small stuff, from water temperature to the last swirl of steamed milk.</p></article>
+          <article class="feature"><span class="feature-icon" aria-hidden="true">✳</span><span class="feature-index">03 / SKILLED HANDS</span><h3>Baristas who care</h3><p>Good coffee starts with curious people who love sharing what they know.</p></article>
+          <article class="feature"><span class="feature-icon" aria-hidden="true">⌂</span><span class="feature-index">04 / STAY A WHILE</span><h3>Room to unwind</h3><p>Settle into a soft seat, find a sunny corner, and let the day take its time.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- A responsive image grid gives the café and its craft a little room to shine. -->
+    <section class="gallery-section section-pad page-width" id="gallery">
+      <div class="section-heading gallery-heading">
+        <div><p class="eyebrow"><span></span> AROUND THE HAVEN</p><h2>Little moments, <em>well spent.</em></h2></div>
+        <a class="text-link" href="#contact">Find your corner <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item gallery-large"><img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Sunlit coffee shop interior with inviting wooden furniture"><figcaption>YOUR USUAL, OR SOMETHING NEW?</figcaption></figure>
+        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=760&amp;q=85" alt="Barista carefully pouring steamed milk into coffee"><figcaption>POURED WITH INTENTION</figcaption></figure>
+        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&amp;fit=crop&amp;w=760&amp;q=85" alt="Cosy café interior ready for a quiet afternoon"><figcaption>A PLACE TO LAND</figcaption></figure>
+        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&amp;fit=crop&amp;w=760&amp;q=85" alt="Freshly brewed coffee and beans on a café counter"><figcaption>THE DAILY RITUAL</figcaption></figure>
+        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&amp;fit=crop&amp;w=760&amp;q=85" alt="A rich coffee prepared by hand"><figcaption>GOOD THINGS, BREWING</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="reviews section-pad" aria-labelledby="reviews-title">
+      <div class="page-width">
+        <div class="review-heading"><p class="eyebrow"><span></span> KIND WORDS, GOOD PEOPLE</p><h2 id="reviews-title">Don’t just take <em>our word for it.</em></h2></div>
+        <div class="review-grid">
+          <article class="review-card"><div class="review-top"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=160&amp;h=160&amp;q=80" alt="" class="review-avatar"><div><h3>Olivia M.</h3><span>Regular since 2021</span></div><span class="stars" aria-label="5 out of 5 stars">★★★★★</span></div><blockquote>“The kind of place that somehow remembers your coffee and your week. Their cappuccino is my little non-negotiable.”</blockquote></article>
+          <article class="review-card review-featured"><div class="review-top"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=160&amp;h=160&amp;q=80" alt="" class="review-avatar"><div><h3>Daniel R.</h3><span>Neighbourhood regular</span></div><span class="stars" aria-label="5 out of 5 stars">★★★★★</span></div><blockquote>“A genuinely lovely space, thoughtful people, and coffee that’s always on point. It feels like the neighbourhood’s living room.”</blockquote></article>
+          <article class="review-card"><div class="review-top"><img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&amp;fit=crop&amp;w=160&amp;h=160&amp;q=80" alt="" class="review-avatar"><div><h3>Amara K.</h3><span>Here for the cold brew</span></div><span class="stars" aria-label="5 out of 5 stars">★★★★★</span></div><blockquote>“Found my new favourite corner. The cold brew is wonderfully smooth, and the team makes every visit feel easy.”</blockquote></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="page-width contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow eyebrow-light"><span></span> COME ON IN</p>
+          <h2>We’ll put the<br>kettle <em>on.</em></h2>
+          <p class="contact-intro">Drop by for your favourite, or get in touch with a question. There’s always a seat for you.</p>
+          <div class="contact-details">
+            <div><span class="detail-label">FIND US</span><p>24 Maple Street, Old Town<br>Portland, OR 97205</p></div>
+            <div><span class="detail-label">SAY HELLO</span><p><a href="tel:+15035550148">+1 (503) 555-0148</a><br><a href="mailto:hello@brewhaven.com">hello@brewhaven.com</a></p></div>
+            <div><span class="detail-label">WHEN WE’RE HERE</span><p>Mon – Fri &nbsp; 7am – 6pm<br>Sat – Sun &nbsp; 8am – 5pm</p></div>
+          </div>
+        </div>
+        <form class="contact-form" action="mailto:hello@brewhaven.com" method="post" enctype="text/plain">
+          <p class="form-kicker">A NOTE TO THE HAVEN</p>
+          <h3>What’s on your mind?</h3>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="How should we call you?" required>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="3" placeholder="A little hello, perhaps..." required></textarea>
+          <button class="button form-submit" type="submit">Send us a note <span aria-hidden="true">↗</span></button>
+          <p class="form-note">We’ll be in touch as soon as the coffee’s poured.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-main">
+      <a class="brand footer-brand" href="#home" aria-label="Brew Haven home"><span class="brand-mark" aria-hidden="true">B<span>·</span>H</span><span class="brand-name">BREW HAVEN<small>COFFEE & COMPANY</small></span></a>
+      <p class="footer-line">A little more presence.<br>A really good cup.</p>
+      <div class="footer-nav"><span>TAKE A LOOK AROUND</span><a href="#about">Our story</a><a href="#menu">The menu</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div>
+      <div class="social-links"><span>FOLLOW ALONG</span><div><a href="https://www.instagram.com/" aria-label="Instagram">ig</a><a href="https://www.facebook.com/" aria-label="Facebook">fb</a><a href="https://www.pinterest.com/" aria-label="Pinterest">p</a></div></div>
+    </div>
+    <div class="footer-bottom page-width"><span>© 2026 BREW HAVEN COFFEE & COMPANY</span><span>MADE SLOWLY, WITH LOVE <b>♥</b></span><a href="#home">BACK TO TOP ↑</a></div>
+  </footer>
+</body>
+</html>
