@@ -20,21 +20,3 @@
   &nbsp;&middot;&nbsp;
   <a href="style.css">View the stylesheet</a>
 </p>
-
-## Features
-
-- Responsive navigation and mobile menu
-- Editorial coffee shop layout
-- Menu, gallery, reviews, and contact sections
-- Accessible labels and semantic HTML
-- Contact form with email support
-
-## Run locally
-
-Open [index.html](index.html) in a browser, or start a local server:
-
-```powershell
-python -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
