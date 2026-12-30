@@ -20,3 +20,11 @@
   &nbsp;&middot;&nbsp;
   <a href="style.css">View the stylesheet</a>
 </p>
+
+<p align="center">
+  Repository:
+  <a href="https://github.com/chidanandkumbar150-hsh/coffe-shop-web">coffe-shop-web</a>
+  &nbsp;&middot;&nbsp;
+  GitHub:
+  <a href="https://github.com/chidanandkumbar150-hsh">chidanandkumbar150-hsh</a>
+</p>
