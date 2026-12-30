@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title description">
+  <title id="title">Brew Haven</title>
+  <desc id="description">A warm coffee shop website project</desc>
+  <rect width="900" height="220" fill="#fffdf8"/>
+  <path d="M450 42c-28 0-50 22-50 50 0 20 12 37 29 45h42c17-8 29-25 29-45 0-28-22-50-50-50z" fill="#593a2d"/>
+  <path d="M422 137h56v9h-56zM430 146h40v8h-40z" fill="#593a2d"/>
+  <path d="M500 69c22 5 22 35 0 40M500 82c10 2 10 12 0 14" fill="none" stroke="#593a2d" stroke-width="5" stroke-linecap="round"/>
+  <text x="450" y="192" fill="#29211d" text-anchor="middle" font-family="Georgia, serif" font-size="38" letter-spacing="7">BREW HAVEN</text>
+</svg>
